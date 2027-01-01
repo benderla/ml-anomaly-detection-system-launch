@@ -230,3 +230,9 @@ Phase 3 — Production Deployment
 ---
 
 This project demonstrates how launching ML systems requires balancing technical design with operational decision-making and execution discipline.
+
+## Test the model path
+
+Install `requirements.txt` and run `python -m pytest -q`. The test uses
+synthetic data to check feature generation and repeatable model scoring.
+It does not verify production launch targets.
