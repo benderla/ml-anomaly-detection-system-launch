@@ -1,3 +1,5 @@
+> Proposed architecture. Kafka, Spark, the API and monitoring are design choices. Their deployment is not verified in this repo.
+
 # ML Anomaly Detection System Architecture
 
 ## Objective

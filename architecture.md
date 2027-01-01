@@ -1,3 +1,5 @@
+> Proposed design and targets. Implementation and live measurements are not verified here.
+
 # ML System Architecture
 
 This document describes the architecture of the anomaly detection platform.

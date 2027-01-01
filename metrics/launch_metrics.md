@@ -1,3 +1,5 @@
+> These are proposed launch targets. No measured production results are recorded here.
+
 # Launch Success Metrics
 
 Operational Metrics

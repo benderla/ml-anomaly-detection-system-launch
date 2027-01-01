@@ -1,3 +1,5 @@
+> Project scope: this is a launch plan with a small feature and model example. The API, streaming, monitoring and production rollout are planned components. The metrics are targets.
+
 # ML Anomaly Detection System Launch
 
 This project outlines what it takes to launch an anomaly detection system from concept to production, focusing on execution challenges, tradeoffs, and operational decisions.
