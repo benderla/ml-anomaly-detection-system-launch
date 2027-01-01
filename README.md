@@ -238,3 +238,10 @@ This project demonstrates how launching ML systems requires balancing technical 
 Install `requirements.txt` and run `python -m pytest -q`. The test uses
 synthetic data to check feature generation and repeatable model scoring.
 It does not verify production launch targets.
+
+
+### Dependency environments
+
+The default `requirements.txt` uses the pinned CI lock and excludes Pillow and notebook tools. 
+
+Research and plotting dependencies are optional. Install `requirements-research.in` in a separate virtual environment when working with notebooks. These tools may install Pillow. Avoid processing untrusted images in that environment until the upstream advisory is resolved. See [the advisory](https://github.com/advisories/GHSA-rr9w-vmjp-9cg9) and issue #8.
