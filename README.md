@@ -113,17 +113,10 @@ These changes would reduce rework and improve system reliability.
 
 ---
 
-## What Would Break
+## Potential failure scenarios
 - Data pipeline delays → model staleness
 - Threshold drift → alert fatigue
 - API latency → downstream system impact
-
----
-
-## Tradeoffs
-- Precision vs recall (security vs noise)
-- Batch vs real-time inference
-- Simplicity vs scalability
 
 ---
 
@@ -131,7 +124,7 @@ These changes would reduce rework and improve system reliability.
 
 ![System Architecture](diagrams/ml-system-architecture.png)
 
-High-level flow:
+Proposed high-level flow:
 
 Network Logs  
 → Data Ingestion  
@@ -142,7 +135,7 @@ Network Logs
 
 ---
 
-## Launch Plan
+## Proposed launch plan
 
 Phase 1 — Prototype  
 - validate anomaly detection model  
@@ -158,7 +151,7 @@ Phase 3 — Production Deployment
 
 ---
 
-## Program Milestones
+## Target program milestones
 
 | Milestone | Owner | Target |
 |----------|------|------|
@@ -203,7 +196,7 @@ Phase 3 — Production Deployment
 
 ---
 
-## Mitigation Strategy
+## Proposed mitigation strategy
 
 * Monitor input and prediction distributions
 * Tune thresholds using evaluation metrics
@@ -222,7 +215,7 @@ Phase 3 — Production Deployment
 
 ---
 
-## Future Improvements
+## Planned improvements
 
 - deploy inference service using FastAPI  
 - add automated retraining pipeline  
