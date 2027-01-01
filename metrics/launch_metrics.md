@@ -4,7 +4,7 @@
 
 Operational Metrics
 
-• Model latency < 200 ms
+• API p95 latency < 200 ms
 • System uptime > 99.9%
 
 ML Metrics
