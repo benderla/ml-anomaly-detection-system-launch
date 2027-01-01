@@ -1,3 +1,5 @@
+> Proposed rollout plan. No production rollout is verified here. The [related synthetic integration demo](https://github.com/benderla/network-attack-detection/blob/main/docs/synthetic-integration-validation.md) does not satisfy live release gates.
+
 # Release Plan
 
 ## Release Phases
