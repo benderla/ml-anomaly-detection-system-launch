@@ -4,7 +4,7 @@
 
 ## System Availability
 
-Target uptime: 99.9%
+Proposed target uptime: > 99.9%
 
 Measurement:
 • API availability monitoring
@@ -29,7 +29,7 @@ Mitigation:
 
 ---
 
-## Model Accuracy
+## Model Precision
 
 Target precision: > 85%
 
@@ -38,7 +38,7 @@ Measurement:
 • comparison against labeled validation dataset
 
 Mitigation:
-• retraining pipeline triggered when accuracy drops below threshold
+• review the labeled results and consider retraining when precision misses the target
 
 ---
 
