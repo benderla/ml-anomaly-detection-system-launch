@@ -1,3 +1,5 @@
+> Proposed design and targets. Implementation and live measurements are not verified here.
+
 # Service Level Objectives (SLO)
 
 ## System Availability
