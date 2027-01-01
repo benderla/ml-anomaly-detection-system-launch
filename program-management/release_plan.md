@@ -21,10 +21,13 @@ minimum sample sizes and exclusions before launch.
 
 | Measure | Proposed pass rule | Evidence | Proposed owner |
 | --- | --- | --- | --- |
-| Availability | Above 99.9% | Available time divided by monitored time | Platform Engineering |
+| Availability | At least 99.9% | Available time divided by monitored time | Platform Engineering |
 | Latency | p95 below 200 ms | API response times during the agreed window | Platform Engineering |
 | Precision | Above 85% | True positives divided by all flagged cases on labeled data | ML Team |
 | False-positive rate | Below 10% | False positives divided by all labeled benign cases | Security and ML Team |
+| API errors | Limit to be approved | Failed requests divided by all requests | Platform Engineering |
+| Data quality | Limit to be approved | Invalid or missing records divided by all records | Data Engineering |
+| Alert volume | Limit to be approved | Alerts per agreed time window | Security Team |
 
 Missing data, a zero denominator or an unapproved window leaves the gate
 open. Record the actual values, sample sizes, window, model version and
@@ -40,7 +43,9 @@ step after reviewing the gates and incident response drill.
 
 ## Stop and rollback
 
-Pause expansion on a failed or unknown gate. Platform Engineering coordinates
+Pause expansion on a failed or unknown gate, including error rate, data
+quality and alert volume. The operating team must approve their limits
+before rollout. Platform Engineering coordinates
 rollback to the last verified version with the release owner. Record the
 decision and recovery check in the decision log. No automatic retraining
 or rollout is authorized by this plan.
