@@ -113,13 +113,6 @@ These changes would reduce rework and improve system reliability.
 
 ---
 
-## Potential failure scenarios
-- Data pipeline delays → model staleness
-- Threshold drift → alert fatigue
-- API latency → downstream system impact
-
----
-
 ## Architecture
 
 ![System Architecture](diagrams/ml-system-architecture.png)
@@ -171,20 +164,6 @@ Phase 3 — Production Deployment
 | Model drift | Degrading predictions | Monitoring and retraining |
 | False positives | Alert fatigue | Threshold tuning |
 | System latency | Slow detection | Scalable infrastructure |
-
----
-
-## Tradeoffs
-
-* Precision vs Recall
-
-  * Higher recall catches more attacks but increases false positives
-* Batch vs Real-Time
-
-  * Batch is simpler; real-time increases complexity and cost
-* Simplicity vs Scalability
-
-  * Lightweight system vs production-grade infrastructure
 
 ---
 
