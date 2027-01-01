@@ -21,7 +21,7 @@ minimum sample sizes and exclusions before launch.
 
 | Measure | Proposed pass rule | Evidence | Proposed owner |
 | --- | --- | --- | --- |
-| Availability | At least 99.9% | Available time divided by monitored time | Platform Engineering |
+| Availability | Above 99.9% | Available time divided by monitored time | Platform Engineering |
 | Latency | p95 below 200 ms | API response times during the agreed window | Platform Engineering |
 | Precision | Above 85% | True positives divided by all flagged cases on labeled data | ML Team |
 | False-positive rate | Below 10% | False positives divided by all labeled benign cases | Security and ML Team |
